@@ -1,1 +1,1 @@
-ADDREQUIRES="uhd cppunit jack portaudio SoapySDR Sphinx python3-lxml python3-numpy qwt wxPython"
+ADDREQUIRES="cppunit jack portaudio SoapySDR Sphinx python3-lxml python3-numpy qwt wxPython"
